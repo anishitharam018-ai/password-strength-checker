@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f1e8;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  color: #000;
+}
+
+.main {
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.subtitle {
+  color: #888;
+  margin-top: -10px;
+}
+
+.card {
+  width: 420px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.inputBox {
+  position: relative;
+  margin: 0 auto;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  box-sizing: border-box;
+}
+
+.eye {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+}
+
+.eye svg {
+  width: 20px;
+  height: 20px;
+}
+
+.strengthHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.label {
+  color: #19a974;
+}
+
+.bars {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.bar {
+  flex: 1;
+  height: 8px;
+  border-radius: 5px;
+  background: #ddd;
+}
+
+.checks {
+  margin-top: 20px;
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.checks li {
+  margin-bottom: 10px;
+  color: #777;
+}
+
+.checks li.valid {
+  color: #19a974;
+  font-weight: 500;
+}
+
+.note {
+  margin-top: 20px;
+  color: #bbb;
+  font-size: 14px;
+}
